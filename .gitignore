@@ -1,0 +1,16 @@
+# local env files
+.env*.local
+.env
+.venv
+.idea/
+__pycache__
+*.pyc
+.specstory
+.mypy_cache
+.cursor
+.cursorrules
+.repomix-output.txt
+repomix-output.txt
+artifacts/
+uploads/
+tool.config.json
